@@ -1,0 +1,26 @@
+[물고기]
+perch = 농어
+pike = 강꼬치고기
+trout = 송어
+rainbow_trout = 무지개송어
+whitefish = 백어
+haddock = 해덕
+cod = 대구
+salmon = 연어
+catfish = 메기
+arctic_char = 북극곤들매기
+redfish = 홍치
+salmon_shark = 악상어
+black_grouper = 검은참바리
+misty_grouper = 잿빛참바리
+stingray = 가오리
+swordfish = 황새치
+tuna = 참치
+cave_crab = 게
+axolotl = 우파루파
+mahi_mahi = 마히마히
+eel = 장어
+
+[미끼]
+blueberry = 블루베리
+earthworm = 지렁이
